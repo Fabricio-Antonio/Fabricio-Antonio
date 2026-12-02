@@ -24,7 +24,7 @@
 <br/>
 <div align="justify">
   
-I’m Fabrício Santos, a Software Developer with +2 years of experience building web and mobile applications. Currently working in HealthTech with Computer Vision applied to healthcare at Federal University of Alagoas.
+I’m Fabrício Santos, a Software Developer with +3 years of experience building web and mobile applications. Currently working in HealthTech with Computer Vision applied to healthcare at Federal University of Alagoas.
 <br>
 <br>
 > "Talk is cheap. Show me the code." - Linus Torvalds
